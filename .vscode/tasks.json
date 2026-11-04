@@ -1,0 +1,50 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Jekyll: Serve",
+      "detail": "Start local test server",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "type": "shell",
+      "command": "bundle exec jekyll serve",
+      "isBackground": true,
+      "problemMatcher": [
+        {
+          "pattern": [
+            {
+              "regexp": ".",
+              "file": 1,
+              "location": 2,
+              "message": 3
+            }
+          ],
+          "background": {
+            "activeOnStart": true,
+            "beginsPattern": "Server address:",
+            "endsPattern": "Server running... press ctrl-c to stop"
+          }
+        }
+      ]
+    },
+    { "label": "Jekyll: Build",
+      "detail": "Compile production build",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "type": "shell",
+      "command": "bundle exec jekyll build"
+    },
+    { "label": "Bundler: Install",
+      "detail": "Install project gems; this is needed before any jekyll commands work in the local environment.",
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "type": "shell",
+      "command": "bundle install"
+    },
+  ]
+}

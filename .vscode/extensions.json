@@ -1,7 +1,8 @@
 {
-    "recommendations": [
-        "Dedsec727.jekyll-run",
-        "ginfuru.ginfuru-vscode-jekyll-syntax",
-        "mhutchie.git-graph",
-    ]
+  "recommendations": [
+    "Dedsec727.jekyll-run",
+    "ginfuru.ginfuru-vscode-jekyll-syntax",
+    "mhutchie.git-graph",
+    "EditorConfig.EditorConfig",
+  ]
 }

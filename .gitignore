@@ -6,7 +6,3 @@ _site
 vendor
 Gemfile.lock
 
-# VS Code
-.vscode/**
-!.vscode/extensions.json
-!.vscode/settings.json

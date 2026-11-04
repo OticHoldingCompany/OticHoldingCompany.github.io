@@ -1,6 +1,6 @@
 {
-    "emmet.includeLanguages": {
-        "jekyll": "html",
-        "scss": "css"
-    }
+  "emmet.includeLanguages": {
+    "jekyll": "html",
+    "scss": "css"
+  }
 }
